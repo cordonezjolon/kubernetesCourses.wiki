@@ -14,3 +14,6 @@
 ## Edit objects definition
 * `kubectl edit <TypeObject> <NameObject>`
 
+## Scale command to change number of replicas
+* `kubectl scale <TypeObject> <NameObject> --replicas=<NumberOfReplicas>`
+
