@@ -11,3 +11,6 @@
 ## Describe objects
 * `kubectl describe <TypeObject> <NameObject>`
 
+## Edit objects definition
+* `kubectl edit <TypeObject> <NameObject>`
+
