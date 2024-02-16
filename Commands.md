@@ -17,3 +17,10 @@
 ## Scale command to change number of replicas
 * `kubectl scale <TypeObject> <NameObject> --replicas=<NumberOfReplicas>`
 
+## Apply changes from file create/ update
+* `kubectl apply -f <FileName>`
+
+## Deployment commands
+* Apply version changes to deployment `kubectl rollout deployment/<DeploymentName>`
+* View deployment history `kubectl rollout history deployment/<DeploymentName>`
+* Rollback deployment  `kubectl rollout undo deployment/<DeploymentName>`
