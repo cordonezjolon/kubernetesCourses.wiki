@@ -24,3 +24,4 @@
 * Apply version changes to deployment `kubectl rollout deployment/<DeploymentName>`
 * View deployment history `kubectl rollout history deployment/<DeploymentName>`
 * Rollback deployment  `kubectl rollout undo deployment/<DeploymentName>`
+* Status deployment current status/ status logs `kubectl rollout status deployment/<DeploymentName>`
