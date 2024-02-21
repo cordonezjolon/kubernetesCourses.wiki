@@ -4,4 +4,4 @@
 `minikube start`
 
 ## See Node Port when minikube is on Docker container
-`minikube service hello-minikube --url`
+`minikube service <serviceName> --url`
