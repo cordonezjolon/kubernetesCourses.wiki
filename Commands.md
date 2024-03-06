@@ -25,3 +25,9 @@
 * View deployment history `kubectl rollout history deployment/<DeploymentName>`
 * Rollback deployment  `kubectl rollout undo deployment/<DeploymentName>`
 * Status deployment current status/ status logs `kubectl rollout status deployment/<DeploymentName>`
+
+## Get object from specific namespace 
+* `kubectl get <object> --namespace=<namespaceName>`
+
+## Set conext to move to specific namespace 
+* `kubectl config set-context $(kubectl config current-context) --namespace=<namespaceName>` After this command you dont have to use namespace flag. 
