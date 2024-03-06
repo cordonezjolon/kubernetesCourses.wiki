@@ -31,3 +31,6 @@
 
 ## Set conext to move to specific namespace 
 * `kubectl config set-context $(kubectl config current-context) --namespace=<namespaceName>` After this command you dont have to use namespace flag. 
+
+## List objects from all namespaces 
+* `kubectl get <object> --all-namespaces`
