@@ -36,4 +36,4 @@
 * `kubectl get <object> --all-namespaces`
 
 ## Create files for specifik kind of object, instead create files from scratch
-* `kubectl run nginx --image=nginx --dry-run=client -o yaml` Use de --dry-run=cliente to validate imperative commands and -o yaml to export the file on yaml format without create a file or an object inside the cluster. 
+* `kubectl run nginx --image=nginx --dry-run=client -o yaml` Use de --dry-run=cliente to validate imperative commands and `-o yaml` to export the file on yaml format without create a file or an object inside the cluster. Also you can add  `> nginx-deployment.yaml` to create a file and after that edit it. 
