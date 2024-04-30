@@ -40,3 +40,6 @@
 
 ## View admission controller enabled which are normally disabled 
 `grep enable-admission-plugins /etc/kubernetes/manifests/kube-apiserver.yaml`
+
+## View enabled and disabled plugins in cluster 
+`ps -ef | grep kube-apiserver | grep admission-plugins`
