@@ -48,3 +48,8 @@
 This command allows you `kubectl proxy 8001&` start a proxy server on your local machine to access the API whitout expose it to internet. 
 
 `curl localhost:8001/curl localhost:8001/apis/authorization.k8s.io` to get information from API 
+
+## Change API Version with kubectl convert to migrate versions and save in output file 
+`kubectl convert -f ingress-old.yaml --output-version networking.k8s.io/v1 > ingress-new.ya
+ml`
+
