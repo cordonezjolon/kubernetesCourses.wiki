@@ -43,3 +43,8 @@
 
 ## View enabled and disabled plugins in cluster 
 `ps -ef | grep kube-apiserver | grep admission-plugins`
+
+## ApiGroups information
+This command allows you `kubectl proxy 8001&` start a proxy server on your local machine to access the API whitout expose it to internet. 
+
+`curl localhost:8001/curl localhost:8001/apis/authorization.k8s.io` to get information from API 
